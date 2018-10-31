@@ -10,5 +10,5 @@ Welcome to the BikeDeedNodeServer wiki!
 * ./copybikedeedresources.sh
 * sudo docker build -t bikedeed-node-server-docker .
 * docker image ls
-* docker run -p 3000:3000 bikedeed-node-server-docker
+* docker run [-e NODE_ENV='production'] -p 3000:3000 bikedeed-node-server-docker
 * in browser go to http://hostname:3000
